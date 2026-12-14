@@ -28,7 +28,7 @@ https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 | Menor MAE en validación | Ensemble | 31.33 |
 | Menor MAE en test | SARIMAX | 38.09 |
 | Menor RMSE en test | Ensemble | 53.87 |
-| Mejor cobertura probabilística | SARIMAX calibrado | 80.22 % |
+| Mejor cobertura probabilística | SARIMAX calibrado | 80.22 |
 
 ## Reproducibilidad
 
